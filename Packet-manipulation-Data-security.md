@@ -1,6 +1,9 @@
 # What is a packet?
 A piece of a message transmitted over a packet-switching network. See under packet switching. One of the key features of a packet is that it contains the destination address in addition to the data. In IP networks, packets are often called datagrams.
 
+
+![](https://www.mbaskool.com/2015_images/stories/sep-images/rat-packswtch.jpg)
+
 ## What is packet switching?
 Refers to protocols in which messages are divided into packets before they are sent. Each packet is then transmitted individually and can even follow different routes to its destination. Once all the packets forming a message arrive at the destination, they are recompiled into the original message.
 
