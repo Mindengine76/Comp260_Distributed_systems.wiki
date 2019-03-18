@@ -8,4 +8,5 @@ Most modern Wide Area Network (WAN) protocols, including TCP/IP, X.25, and Frame
 
 A new technology, ATM, attempts to combine the best of both worlds -- the guaranteed delivery of circuit-switched networks and the robustness and efficiency of packet-switching networks.
 
-## What is 
+## What is packet filtering?
+Also referred to as static packet filtering. Controlling access to a network by analyzing the incoming and outgoing packets and letting them pass or halting them based on the IP addresses of the source and destination. Packet filtering is one technique, among many, for implementing security firewalls.
