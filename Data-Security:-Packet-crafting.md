@@ -35,3 +35,5 @@ As mentioned earlier, the packet crafting attack is a tough one to tackle. Despi
 Summary
 
 Packet crafting is a good way to audit your network; however it can be used by evil hackers to penetrate into a network, by exploiting vulnerabilities. Properly configuring firewalls, switches and routers is an important step to prevent networks from crafting attacks and the network administrators should understand it’s important. Packet crafting attacks typically can happen from outside the firm’s local area network, which demands for a carefully designed perimeter defense security system for network infrastructure.
+
+ref: http://www.valencynetworks.com/blogs/cyber-attacks-explained-packet-crafting/
