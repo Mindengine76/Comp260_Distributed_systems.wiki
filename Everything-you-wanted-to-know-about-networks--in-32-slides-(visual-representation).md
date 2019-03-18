@@ -50,3 +50,8 @@ https://image.slidesharecdn.com/computer-networks-network-160318094911/95/comput
 ![](https://image.slidesharecdn.com/computer-networks-network-160318094911/95/computer-network-types-definition-31-638.jpg?cb=1458294704)
 
 ![](https://image.slidesharecdn.com/computer-networks-network-160318094911/95/computer-network-types-definition-32-638.jpg?cb=1458294704)
+
+
+
+### Reference of source material
+https://www.slideshare.net/shreyarai297/computer-network-types-definition
