@@ -7,6 +7,7 @@
 
 ![](https://image.slidesharecdn.com/computer-networks-network-160318094911/95/computer-network-types-definition-5-638.jpg?cb=1458294704)
 
+# Types of network
 ![](https://image.slidesharecdn.com/computer-networks-network-160318094911/95/computer-network-types-definition-6-638.jpg?cb=1458294704)
 
 ![](https://image.slidesharecdn.com/computer-networks-network-160318094911/95/computer-network-types-definition-7-638.jpg?cb=1458294704)
@@ -35,3 +36,15 @@ https://image.slidesharecdn.com/computer-networks-network-160318094911/95/comput
 
 https://image.slidesharecdn.com/computer-networks-network-160318094911/95/computer-network-types-definition-25-638.jpg?cb=1458294704
 ![](https://image.slidesharecdn.com/computer-networks-network-160318094911/95/computer-network-types-definition-26-638.jpg?cb=1458294704)
+
+https://image.slidesharecdn.com/computer-networks-network-160318094911/95/computer-network-types-definition-27-638.jpg?cb=1458294704
+
+![](https://image.slidesharecdn.com/computer-networks-network-160318094911/95/computer-network-types-definition-28-638.jpg?cb=1458294704)
+
+https://image.slidesharecdn.com/computer-networks-network-160318094911/95/computer-network-types-definition-29-638.jpg?cb=1458294704
+
+![](https://image.slidesharecdn.com/computer-networks-network-160318094911/95/computer-network-types-definition-30-638.jpg?cb=1458294704)
+
+![](https://image.slidesharecdn.com/computer-networks-network-160318094911/95/computer-network-types-definition-31-638.jpg?cb=1458294704)
+
+![](https://image.slidesharecdn.com/computer-networks-network-160318094911/95/computer-network-types-definition-32-638.jpg?cb=1458294704)
