@@ -1,0 +1,3 @@
+# What is sniffing?
+A program and/or device that monitors data traveling over a network. Sniffers can be used both for legitimate network management functions and for stealing information off a network. Unauthorized sniffers can be extremely dangerous to a network's security because they are virtually impossible to detect and can be inserted almost anywhere. This makes them a favorite weapon in the hacker's arsenal.
+On TCP/IP networks, where they sniff packets, they're often called packet sniffers.
